@@ -1,0 +1,43 @@
+Q1.What are React components? Explain functional vs class components.
+    ans. In React, components are the building blocks of a user interface. They are reusable pieces of code that represent a part of the UI.
+    functional components- Functional components are plain JavaScript functions that return JSX elements. They are stateless, meaning they don't have their own state.Modern React uses functional components
+    class components-Class components are JavaScript classes that extend the React.Component class. They can have their own state and lifecycle methods.
+
+Q2.What is the difference between state and props?
+    ans. states are used to update data in components whereas props are used to pass data from one component to another usually from parent to child
+
+Q3.Explain the concept of Virtual DOM and how React uses it
+    ans. Virtual DOM in react is a shallow copy of real react dom. when we update any state in react the virtual dom check those updates and compare them to the real dom and then making changes in real dom where data has changed.
+
+Q4. What are React Hooks? Name a few commonly used ones and their use cases.
+    ans. React Hooks are a way to use state and other React features in functional components
+    commonly used hooks-
+    1. useState- it is used to update data in our component.
+    2. useEffect- It is used to perform side effects in our page.
+    3. useNavigate- It is used to navigate from one page to another.
+    4. useCallback-It is used to perform heavy calculation.
+
+Q5. What is the difference between useEffect and useLayoutEffect?
+ans. useEffect is used to perform side effects in our pages. 
+
+Q6. What is the purpose of useMemo and useCallback hooks?
+    ans. useMemo and useCallback hooks are used to optimize web performance.
+        useMemo prevent rendering of unwanted task while useCallback used to perform heavy calculations.
+
+Q7.What are controlled vs uncontrolled components in React?
+    ans. Controlled components-Controlled components are those where the form data is handled by the component's state. The state is updated using the onChange event handler.
+    Uncontrolled components-Uncontrolled components are those where the form data is handled by the DOM itself. You can access the form data using refs.
+
+Q8. How do you implement routing in a React application?
+ans- Step1-To implement routing in react we need to install react-router-dom package.
+    Step2-after installing the package in main.js file we need to wrap app component inside <BrowserRouter> component .
+    Step3- In our app.js we need to wrap all the components where we want use routing in <Routes> component and after that inside <Routes> we need to use <Route> and inside route our component name.
+        ex. <Route path="/" element={<Home/>} />
+
+Q9. What are React’s best practices for performance optimization?
+ans. 1. use useCallback for heavy calculation. It reduces the time and optimize web performance.
+    2. useMemo-  useMemo prevent rendering of unwanted task while useCallback used to perform heavy calculations.
+    3. images- reduces the number of images help to optimize performance.
+
+
+
